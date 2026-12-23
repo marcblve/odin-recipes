@@ -1,0 +1,1 @@
+This is a practice project from The Odin Project coursework. The intention is to learn the basics of HTML while building it.
